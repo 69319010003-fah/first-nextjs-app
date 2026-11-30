@@ -20,10 +20,15 @@ export default function ProjectsPage() {
 
   return (
     <section aria-labelledby="projects-heading" className="pink-glow-frame">
-      <div className="pink-glow-inner p-6 sm:p-8">
-        <div className="mb-6 flex items-center gap-2">
-          <span className="text-xl text-pink-400 drop-shadow-[0_0_8px_#ff1e8a]">✦</span>
-          <h1 id="projects-heading" className="pink-shimmer-text text-2xl font-bold sm:text-3xl">
+      <div className="pink-glow-inner p-7 sm:p-10">
+        <div className="mb-7 border-b border-pink-500/25 pb-4">
+          <span className="mb-1 block text-xs font-semibold tracking-widest text-pink-400 uppercase">
+            ✦ FEATURED PROJECTS
+          </span>
+          <h1
+            id="projects-heading"
+            className="pink-shimmer-text text-3xl font-extrabold tracking-tight sm:text-4xl"
+          >
             ผลงานเด่น (Featured Projects)
           </h1>
         </div>
@@ -31,10 +36,12 @@ export default function ProjectsPage() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {projects.map((project) => (
             <article key={project.title} className="pink-card-sparkle">
-              <div className="relative z-10 flex h-full flex-col justify-between rounded-[calc(1rem-2px)] bg-[#111116] p-5">
+              <div className="relative z-10 flex h-full flex-col justify-between rounded-[calc(1rem-2px)] bg-[#111116] p-6">
                 <div>
-                  <h2 className="mb-2 text-lg font-bold text-pink-300">{project.title}</h2>
-                  <p className="mb-4 text-sm leading-relaxed text-zinc-300">
+                  <h2 className="mb-3 text-xl font-bold leading-snug text-pink-300">
+                    {project.title}
+                  </h2>
+                  <p className="mb-5 text-sm leading-relaxed text-zinc-300">
                     {project.description}
                   </p>
                 </div>

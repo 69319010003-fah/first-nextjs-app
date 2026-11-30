@@ -14,10 +14,15 @@ export default function SkillsPage() {
 
   return (
     <section aria-labelledby="skills-heading" className="pink-glow-frame">
-      <div className="pink-glow-inner p-6 sm:p-8">
-        <div className="mb-6 flex items-center gap-2">
-          <span className="text-xl text-pink-400 drop-shadow-[0_0_8px_#ff1e8a]">✦</span>
-          <h1 id="skills-heading" className="pink-shimmer-text text-2xl font-bold sm:text-3xl">
+      <div className="pink-glow-inner p-7 sm:p-10">
+        <div className="mb-7 border-b border-pink-500/25 pb-4">
+          <span className="mb-1 block text-xs font-semibold tracking-widest text-pink-400 uppercase">
+            ✦ TECHNICAL SKILLS
+          </span>
+          <h1
+            id="skills-heading"
+            className="pink-shimmer-text text-3xl font-extrabold tracking-tight sm:text-4xl"
+          >
             ทักษะทางเทคนิค (Technical Skills)
           </h1>
         </div>

@@ -5,17 +5,22 @@ export const metadata = {
 export default function ContactPage() {
   return (
     <section aria-labelledby="contact-heading" className="pink-glow-frame">
-      <div className="pink-glow-inner p-6 sm:p-8">
-        <div className="mb-3 flex items-center gap-2">
-          <span className="text-xl text-pink-400 drop-shadow-[0_0_8px_#ff1e8a]">✦</span>
-          <h1 id="contact-heading" className="pink-shimmer-text text-2xl font-bold sm:text-3xl">
+      <div className="pink-glow-inner p-7 sm:p-10">
+        <div className="mb-7 border-b border-pink-500/25 pb-4">
+          <span className="mb-1 block text-xs font-semibold tracking-widest text-pink-400 uppercase">
+            ✦ GET IN TOUCH
+          </span>
+          <h1
+            id="contact-heading"
+            className="pink-shimmer-text text-3xl font-extrabold tracking-tight sm:text-4xl"
+          >
             ติดต่อสอบถาม / ร่วมงาน (Contact)
           </h1>
         </div>
 
-        <div className="mb-6 rounded-2xl border border-pink-500/25 bg-zinc-900/75 p-5">
-          <p className="text-zinc-300">
-            หากสนใจพูดคุย แลกเปลี่ยนความรู้ หรือติดต่อเรื่องฝึกงาน สามารถส่งอีเมลติดต่อได้โดยตรงค่ะ
+        <div className="mb-7 rounded-2xl border border-pink-500/25 bg-zinc-900/75 p-5 sm:p-6">
+          <p className="text-base leading-relaxed text-zinc-300">
+            หากสนใจพูดคุย แลกเปลี่ยนความรู้ หรือติดต่อเรื่องฝึกงาน สามารถส่งอีเมลติดต่อได้โดยตรงครับ
           </p>
         </div>
 
