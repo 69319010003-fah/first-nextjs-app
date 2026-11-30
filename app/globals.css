@@ -119,3 +119,17 @@
 .sparkle-dot {
   animation: sparkle-float 2.6s ease-in-out infinite;
 }
+
+@keyframes kitty-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(4deg);
+  }
+}
+
+.kitty-bg-watermark {
+  animation: kitty-float 6s ease-in-out infinite;
+  filter: drop-shadow(0 0 18px rgba(255, 30, 138, 0.45));
+}

@@ -15,7 +15,7 @@ export default function ContactPage() {
 
         <div className="mb-6 rounded-2xl border border-pink-500/25 bg-zinc-900/75 p-5">
           <p className="text-zinc-300">
-            หากสนใจพูดคุย แลกเปลี่ยนความรู้ หรือติดต่อเรื่องฝึกงาน สามารถส่งอีเมลติดต่อได้โดยตรงครับ
+            หากสนใจพูดคุย แลกเปลี่ยนความรู้ หรือติดต่อเรื่องฝึกงาน สามารถส่งอีเมลติดต่อได้โดยตรงค่ะ
           </p>
         </div>
 

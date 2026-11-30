@@ -13,18 +13,78 @@ export const metadata = {
   description: "เว็บไซต์แฟ้มสะสมผลงานส่วนตัว พัฒนาด้วย Next.js และ Tailwind CSS",
 };
 
+function CuteKittyWatermark({ className }) {
+  return (
+    <svg
+      viewBox="0 0 220 190"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+    >
+      {/* โครงหน้า + หูแมว */}
+      <path
+        d="M52 72 L40 24 L86 48 Q110 43 134 48 L180 24 L168 72 C188 92 188 134 162 154 C138 172 82 172 58 154 C32 134 32 92 52 72 Z"
+        stroke="#ff4da6"
+        strokeWidth="3.5"
+        strokeLinejoin="round"
+        fill="rgba(255, 30, 138, 0.04)"
+      />
+      {/* โบว์ด้านขวา (เอกลักษณ์คิตตี้) */}
+      <g transform="translate(148, 42) rotate(22)">
+        <path
+          d="M-6 0 C-26 -18 -34 18 -6 0 Z"
+          fill="#ff1e8a"
+          fillOpacity="0.35"
+          stroke="#ff7eb9"
+          strokeWidth="2.5"
+        />
+        <path
+          d="M6 0 C26 -18 34 18 6 0 Z"
+          fill="#ff1e8a"
+          fillOpacity="0.35"
+          stroke="#ff7eb9"
+          strokeWidth="2.5"
+        />
+        <circle cx="0" cy="0" r="6" fill="#ff4da6" stroke="#ffffff" strokeWidth="1.5" />
+      </g>
+      {/* ตาซ้าย-ขวา */}
+      <ellipse cx="78" cy="112" rx="5.5" ry="7.5" fill="#ff7eb9" />
+      <ellipse cx="142" cy="112" rx="5.5" ry="7.5" fill="#ff7eb9" />
+      {/* จมูก */}
+      <ellipse cx="110" cy="126" rx="7" ry="4.5" fill="#ff1e8a" stroke="#ffb3d9" strokeWidth="1.5" />
+      {/* หนวดด้านซ้าย 3 เส้น */}
+      <line x1="20" y1="104" x2="48" y2="108" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
+      <line x1="16" y1="118" x2="46" y2="118" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
+      <line x1="22" y1="132" x2="48" y2="127" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
+      {/* หนวดด้านขวา 3 เส้น */}
+      <line x1="172" y1="108" x2="200" y2="104" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
+      <line x1="174" y1="118" x2="204" y2="118" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
+      <line x1="172" y1="127" x2="198" y2="132" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export default function RootLayout({ children }) {
   return (
     <html lang="th" className="dark">
       <body
         className={`${prompt.className} relative min-h-screen bg-[#07070a] text-zinc-100 antialiased selection:bg-pink-500 selection:text-white`}
       >
-        {/* แสงฟุ้งนีออนสีชมพู + ดาววิบวับพื้นหลัง */}
+        {/* พื้นหลังแสงนีออน + ตัวการ์ตูนคิตตี้จางๆ + ดาววิบวับ */}
         <div aria-hidden="true" className="pointer-events-none fixed inset-0 overflow-hidden">
           <div className="absolute -top-32 -left-32 h-96 w-96 rounded-full bg-pink-600/20 blur-[120px]" />
           <div className="absolute right-0 bottom-0 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15 blur-[130px]" />
 
-          <span className="sparkle-dot absolute top-24 left-[8%] text-lg text-pink-400">✦</span>
+          {/* ตัวการ์ตูนคิตตี้ลายเส้นนีออนจางๆ มุมขวาล่าง */}
+          <CuteKittyWatermark className="kitty-bg-watermark absolute -right-6 bottom-6 h-72 w-72 opacity-20 sm:right-8 sm:bottom-10 sm:h-96 sm:w-96" />
+
+          {/* ตัวการ์ตูนคิตตี้ขนาดเล็กจางๆ มุมซ้ายบน */}
+          <CuteKittyWatermark
+            className="kitty-bg-watermark absolute top-24 left-4 h-40 w-40 opacity-15"
+          />
+
+          {/* ดาววิบวับ */}
+          <span className="sparkle-dot absolute top-28 left-[18%] text-lg text-pink-400">✦</span>
           <span
             style={{ animationDelay: "0.7s" }}
             className="sparkle-dot absolute top-40 right-[12%] text-xl text-pink-300"
@@ -39,7 +99,7 @@ export default function RootLayout({ children }) {
           </span>
           <span
             style={{ animationDelay: "2s" }}
-            className="sparkle-dot absolute right-[20%] bottom-20 text-lg text-pink-500"
+            className="sparkle-dot absolute right-[28%] bottom-24 text-lg text-pink-500"
           >
             ✦
           </span>
