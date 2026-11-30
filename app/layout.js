@@ -1,17 +1,15 @@
+"use client";
+
 import { Prompt } from "next/font/google";
+import { usePathname } from "next/navigation";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Sidebar from "./components/Sidebar";
 
 const prompt = Prompt({
   subsets: ["thai", "latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["300", "400", "500", "600", "700", "800"],
 });
-
-export const metadata = {
-  title: "นริชญา เพชรสมบัติ | Front-End Developer",
-  description: "เว็บไซต์แฟ้มสะสมผลงานส่วนตัว พัฒนาด้วย Next.js และ Tailwind CSS",
-};
 
 function CuteKittyWatermark({ className }) {
   return (
@@ -21,7 +19,6 @@ function CuteKittyWatermark({ className }) {
       xmlns="http://www.w3.org/2000/svg"
       className={className}
     >
-      {/* โครงหน้า + หูแมว */}
       <path
         d="M52 72 L40 24 L86 48 Q110 43 134 48 L180 24 L168 72 C188 92 188 134 162 154 C138 172 82 172 58 154 C32 134 32 92 52 72 Z"
         stroke="#ff4da6"
@@ -29,7 +26,6 @@ function CuteKittyWatermark({ className }) {
         strokeLinejoin="round"
         fill="rgba(255, 30, 138, 0.04)"
       />
-      {/* โบว์ด้านขวา (เอกลักษณ์คิตตี้) */}
       <g transform="translate(148, 42) rotate(22)">
         <path
           d="M-6 0 C-26 -18 -34 18 -6 0 Z"
@@ -47,16 +43,12 @@ function CuteKittyWatermark({ className }) {
         />
         <circle cx="0" cy="0" r="6" fill="#ff4da6" stroke="#ffffff" strokeWidth="1.5" />
       </g>
-      {/* ตาซ้าย-ขวา */}
       <ellipse cx="78" cy="112" rx="5.5" ry="7.5" fill="#ff7eb9" />
       <ellipse cx="142" cy="112" rx="5.5" ry="7.5" fill="#ff7eb9" />
-      {/* จมูก */}
       <ellipse cx="110" cy="126" rx="7" ry="4.5" fill="#ff1e8a" stroke="#ffb3d9" strokeWidth="1.5" />
-      {/* หนวดด้านซ้าย 3 เส้น */}
       <line x1="20" y1="104" x2="48" y2="108" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
       <line x1="16" y1="118" x2="46" y2="118" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
       <line x1="22" y1="132" x2="48" y2="127" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
-      {/* หนวดด้านขวา 3 เส้น */}
       <line x1="172" y1="108" x2="200" y2="104" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
       <line x1="174" y1="118" x2="204" y2="118" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
       <line x1="172" y1="127" x2="198" y2="132" stroke="#ff7eb9" strokeWidth="3" strokeLinecap="round" />
@@ -65,8 +57,18 @@ function CuteKittyWatermark({ className }) {
 }
 
 export default function RootLayout({ children }) {
+  const pathname = usePathname();
+  const isHome = pathname === "/";
+
   return (
     <html lang="th" className="dark">
+      <head>
+        <title>นริชญา เพชรสมบัติ | Front-End Developer</title>
+        <meta
+          name="description"
+          content="เว็บไซต์แฟ้มสะสมผลงานส่วนตัว พัฒนาด้วย Next.js และ Tailwind CSS"
+        />
+      </head>
       <body
         className={`${prompt.className} relative min-h-screen bg-[#07070a] text-zinc-100 antialiased selection:bg-pink-500 selection:text-white`}
       >
@@ -75,15 +77,9 @@ export default function RootLayout({ children }) {
           <div className="absolute -top-32 -left-32 h-96 w-96 rounded-full bg-pink-600/20 blur-[120px]" />
           <div className="absolute right-0 bottom-0 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15 blur-[130px]" />
 
-          {/* ตัวการ์ตูนคิตตี้ลายเส้นนีออนจางๆ มุมขวาล่าง */}
           <CuteKittyWatermark className="kitty-bg-watermark absolute -right-6 bottom-6 h-72 w-72 opacity-20 sm:right-8 sm:bottom-10 sm:h-96 sm:w-96" />
+          <CuteKittyWatermark className="kitty-bg-watermark absolute top-24 left-4 h-40 w-40 opacity-15" />
 
-          {/* ตัวการ์ตูนคิตตี้ขนาดเล็กจางๆ มุมซ้ายบน */}
-          <CuteKittyWatermark
-            className="kitty-bg-watermark absolute top-24 left-4 h-40 w-40 opacity-15"
-          />
-
-          {/* ดาววิบวับ */}
           <span className="sparkle-dot absolute top-28 left-[18%] text-lg text-pink-400">✦</span>
           <span
             style={{ animationDelay: "0.7s" }}
@@ -107,14 +103,20 @@ export default function RootLayout({ children }) {
 
         <Navbar />
 
-        <div className="relative z-10 mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 py-8 sm:px-6 lg:grid-cols-12">
-          <div className="lg:col-span-4">
-            <Sidebar />
+        {isHome ? (
+          <main className="relative z-10 mx-auto max-w-6xl px-4 py-10 sm:px-6">
+            {children}
+          </main>
+        ) : (
+          <div className="relative z-10 mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 py-8 sm:px-6 lg:grid-cols-12">
+            <div className="lg:col-span-4">
+              <Sidebar />
+            </div>
+            <main className="lg:col-span-8">{children}</main>
           </div>
-          <main className="lg:col-span-8">{children}</main>
-        </div>
+        )}
 
-        <footer className="relative z-10 mt-12 border-t border-pink-500/25 bg-black/70 py-6 text-center text-sm text-pink-300/70 backdrop-blur">
+        <footer className="relative z-10 mt-14 border-t border-pink-500/25 bg-black/70 py-6 text-center text-sm text-pink-300/70 backdrop-blur">
           <p>© 2026 นริชญา เพชรสมบัติ — Portfolio.dev</p>
         </footer>
       </body>
