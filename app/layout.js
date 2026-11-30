@@ -24,20 +24,20 @@ function CuteKittyWatermark({ className }) {
         stroke="#ff4da6"
         strokeWidth="3.5"
         strokeLinejoin="round"
-        fill="rgba(255, 30, 138, 0.04)"
+        fill="rgba(255, 30, 138, 0.05)"
       />
       <g transform="translate(148, 42) rotate(22)">
         <path
           d="M-6 0 C-26 -18 -34 18 -6 0 Z"
           fill="#ff1e8a"
-          fillOpacity="0.35"
+          fillOpacity="0.4"
           stroke="#ff7eb9"
           strokeWidth="2.5"
         />
         <path
           d="M6 0 C26 -18 34 18 6 0 Z"
           fill="#ff1e8a"
-          fillOpacity="0.35"
+          fillOpacity="0.4"
           stroke="#ff7eb9"
           strokeWidth="2.5"
         />
@@ -63,39 +63,42 @@ export default function RootLayout({ children }) {
   return (
     <html lang="th" className="dark">
       <head>
-        <title>นริชญา เพชรสมบัติ | Front-End Developer</title>
+        <title>นรีชญา เพชรสมบัติ | Front-End Developer</title>
         <meta
           name="description"
           content="เว็บไซต์แฟ้มสะสมผลงานส่วนตัว พัฒนาด้วย Next.js และ Tailwind CSS"
         />
       </head>
       <body
-        className={`${prompt.className} relative min-h-screen bg-[#07070a] text-zinc-100 antialiased selection:bg-pink-500 selection:text-white`}
+        className={`${prompt.className} cyber-pink-grid relative min-h-screen bg-[#060609] text-zinc-100 antialiased selection:bg-pink-500 selection:text-white`}
       >
-        {/* พื้นหลังแสงนีออน + ตัวการ์ตูนคิตตี้จางๆ + ดาววิบวับ */}
         <div aria-hidden="true" className="pointer-events-none fixed inset-0 overflow-hidden">
-          <div className="absolute -top-32 -left-32 h-96 w-96 rounded-full bg-pink-600/20 blur-[120px]" />
-          <div className="absolute right-0 bottom-0 h-[28rem] w-[28rem] rounded-full bg-fuchsia-600/15 blur-[130px]" />
+          <div className="absolute -top-32 -left-32 h-[30rem] w-[30rem] rounded-full bg-pink-600/25 blur-[130px]" />
+          <div className="absolute right-0 bottom-0 h-[32rem] w-[32rem] rounded-full bg-fuchsia-600/20 blur-[140px]" />
 
-          <CuteKittyWatermark className="kitty-bg-watermark absolute -right-6 bottom-6 h-72 w-72 opacity-20 sm:right-8 sm:bottom-10 sm:h-96 sm:w-96" />
-          <CuteKittyWatermark className="kitty-bg-watermark absolute top-24 left-4 h-40 w-40 opacity-15" />
+          <div className="laser-beam top-[22%] left-0" style={{ animationDelay: "0s" }} />
+          <div className="laser-beam top-[64%] left-0" style={{ animationDelay: "2.2s" }} />
+          <div className="laser-beam top-[86%] left-0" style={{ animationDelay: "1.1s" }} />
+
+          <CuteKittyWatermark className="kitty-bg-watermark absolute -right-4 bottom-6 h-72 w-72 opacity-25 sm:right-8 sm:bottom-10 sm:h-96 sm:w-96" />
+          <CuteKittyWatermark className="kitty-bg-watermark absolute top-24 left-4 h-40 w-40 opacity-20" />
 
           <span className="sparkle-dot absolute top-28 left-[18%] text-lg text-pink-400">✦</span>
           <span
-            style={{ animationDelay: "0.7s" }}
-            className="sparkle-dot absolute top-40 right-[12%] text-xl text-pink-300"
+            style={{ animationDelay: "0.6s" }}
+            className="sparkle-dot absolute top-36 right-[14%] text-xl text-pink-300"
           >
             ✧
           </span>
           <span
-            style={{ animationDelay: "1.4s" }}
-            className="sparkle-dot absolute bottom-28 left-[18%] text-base text-fuchsia-400"
+            style={{ animationDelay: "1.2s" }}
+            className="sparkle-dot absolute top-[55%] left-[6%] text-base text-fuchsia-400"
           >
             ✦
           </span>
           <span
-            style={{ animationDelay: "2s" }}
-            className="sparkle-dot absolute right-[28%] bottom-24 text-lg text-pink-500"
+            style={{ animationDelay: "1.8s" }}
+            className="sparkle-dot absolute right-[26%] bottom-24 text-lg text-pink-500"
           >
             ✦
           </span>
@@ -116,8 +119,8 @@ export default function RootLayout({ children }) {
           </div>
         )}
 
-        <footer className="relative z-10 mt-14 border-t border-pink-500/25 bg-black/70 py-6 text-center text-sm text-pink-300/70 backdrop-blur">
-          <p>© 2026 นริชญา เพชรสมบัติ — Portfolio.dev</p>
+        <footer className="relative z-10 mt-14 border-t border-pink-500/30 bg-black/80 py-6 text-center text-sm text-pink-300/80 backdrop-blur">
+          <p>© 2026 นรีชญา เพชรสมบัติ — Portfolio.dev</p>
         </footer>
       </body>
     </html>

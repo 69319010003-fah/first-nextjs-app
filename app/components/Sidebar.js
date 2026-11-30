@@ -11,7 +11,7 @@ export default function Sidebar() {
             </div>
             <span className="sparkle-dot absolute -top-1 -right-1 text-base text-pink-400">✦</span>
           </div>
-          <h2 className="text-lg font-bold text-white">นริชญา เพชรสมบัติ</h2>
+          <h2 className="text-lg font-bold text-white">นรีชญา เพชรสมบัติ</h2>
           <p className="mt-1 rounded-full border border-pink-500/40 bg-pink-500/15 px-3 py-0.5 text-xs font-medium text-pink-300">
             Front-End Developer
           </p>
