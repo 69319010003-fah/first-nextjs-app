@@ -32,13 +32,13 @@ export default function HomePage() {
         className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8"
       >
         <p className="mb-2 text-sm font-semibold text-brand">
-          สวัสดีครับ ยินดีต้อนรับสู่เว็บไซต์ของผม
+          สวัสดีค่ะ ยินดีต้อนรับสู่เว็บไซต์ของฉัน
         </p>
         <h1
           id="about-heading"
           className="mb-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
         >
-          สมชาย ใจดี — นักพัฒนาเว็บไซต์สาย Front-End
+          นรีชญา เพชรสมบัติ — นักพัฒนาเว็บไซต์สาย Front-End
         </h1>
         <p className="leading-relaxed text-slate-600">
           นักศึกษาระดับ ปวส. สาขาเทคโนโลยีสารสนเทศ ที่มีความสนใจในการพัฒนาเว็บไซต์สมัยใหม่
@@ -123,7 +123,7 @@ export default function HomePage() {
           href="mailto:student@example.com"
           className="inline-block rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-90"
         >
-          ส่งอีเมลหาฉัน (student@example.com)
+          ส่งอีเมลหาฉัน (69319010003@bncc.ac.th)
         </a>
       </section>
     </div>

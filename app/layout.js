@@ -7,7 +7,7 @@ import "./globals.css";
 const notoSansThai = Noto_Sans_Thai({ subsets: ["thai", "latin"] });
 
 export const metadata = {
-  title: "สมชาย ใจดี | Front-End Developer",
+  title: "นรีชญา เพชรสมบัติ | Front-End Developer",
   description: "เว็บไซต์แฟ้มสะสมผลงานของนักศึกษา ปวส. สาขาเทคโนโลยีสารสนเทศ",
 };
 

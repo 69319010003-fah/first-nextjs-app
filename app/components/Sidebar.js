@@ -6,9 +6,9 @@ export default function Sidebar() {
     >
       <div className="mb-4 flex flex-col items-center text-center">
         <div className="mb-3 flex h-20 w-20 items-center justify-center rounded-full bg-brand/10 text-2xl font-bold text-brand">
-          สช
+          นญ
         </div>
-        <h2 className="text-lg font-bold text-slate-900">สมชาย ใจดี</h2>
+        <h2 className="text-lg font-bold text-slate-900">นรีชญา เพชรสมบัติ</h2>
         <p className="text-sm text-slate-500">Front-End Developer</p>
       </div>
 
