@@ -1,11 +1,113 @@
 @import "tailwindcss";
 
-/* กำหนดสีประจำเว็บไซต์ แล้วเรียกใช้เป็นคลาส Tailwind ได้ เช่น bg-brand, text-brand */
 @theme {
-  --color-brand: #2563eb;
-  --color-brand-dark: #1d4ed8;
+  --color-brand: #ec4899;
+  --color-brand-dark: #db2777;
+  --color-brand-light: #fbcfe8;
 }
 
-html {
-  scroll-behavior: smooth;
+@keyframes border-spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes sparkle-float {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.85) translateY(0px);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25) translateY(-6px);
+  }
+}
+
+@keyframes shimmer-sweep {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* กรอบไฟวิ่งสีชมพู */
+.pink-glow-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  padding: 2px;
+  background: #fbcfe8;
+  box-shadow: 0 10px 30px -10px rgba(236, 72, 153, 0.35);
+}
+
+.pink-glow-frame::before {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    #f472b6 70deg,
+    #ec4899 130deg,
+    #ffffff 170deg,
+    #db2777 210deg,
+    transparent 290deg
+  );
+  animation: border-spin 4s linear infinite;
+}
+
+.pink-glow-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  width: 100%;
+  border-radius: calc(1.25rem - 2px);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+}
+
+/* กรอบการ์ดย่อยมีไฟวิ่งเมื่อ Hover */
+.pink-card-sparkle {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  padding: 1.5px;
+  background: linear-gradient(135deg, #fbcfe8, #f9a8d4);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pink-card-sparkle:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px -8px rgba(236, 72, 153, 0.4);
+}
+
+.pink-card-sparkle::before {
+  content: "";
+  position: absolute;
+  inset: -60%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    #ec4899 100deg,
+    #ffffff 150deg,
+    #f472b6 200deg,
+    transparent 300deg
+  );
+  animation: border-spin 3.5s linear infinite;
+}
+
+/* ข้อความหัวข้อวิบวับ */
+.pink-shimmer-text {
+  background: linear-gradient(90deg, #be185d, #ec4899, #f472b6, #ec4899, #be185d);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer-sweep 4s linear infinite;
+}
+
+/* จุดดาววิบวับพื้นหลัง */
+.sparkle-dot {
+  animation: sparkle-float 3s ease-in-out infinite;
 }

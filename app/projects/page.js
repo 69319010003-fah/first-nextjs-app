@@ -1,0 +1,58 @@
+export const metadata = {
+  title: "ผลงานเด่น | Portfolio",
+};
+
+export default function ProjectsPage() {
+  const projects = [
+    {
+      title: "เว็บไซต์แฟ้มสะสมผลงานส่วนตัว (Personal Portfolio)",
+      description:
+        "พัฒนาเว็บแอปพลิเคชันแสดงประวัติและผลงานด้วย Next.js App Router, Tailwind CSS และ CSS Modules โดยเน้นโครงสร้าง Semantic HTML",
+      tags: ["Next.js", "Tailwind CSS", "Semantic HTML"],
+    },
+    {
+      title: "ระบบจัดการรายการสิ่งที่ต้องทำ (Task Manager App)",
+      description:
+        "เว็บแอปสำหรับเพิ่ม แก้ไข และจัดหมวดหมู่รายการงานประจำวัน พร้อมระบบกรองสถานะและบันทึกข้อมูลลง LocalStorage",
+      tags: ["JavaScript", "CSS Grid", "LocalStorage"],
+    },
+  ];
+
+  return (
+    <section aria-labelledby="projects-heading" className="pink-glow-frame">
+      <div className="pink-glow-inner p-6 sm:p-8">
+        <div className="mb-6 flex items-center gap-2">
+          <span className="text-xl text-pink-500">✦</span>
+          <h1 id="projects-heading" className="pink-shimmer-text text-2xl font-bold sm:text-3xl">
+            ผลงานเด่น (Featured Projects)
+          </h1>
+        </div>
+
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+          {projects.map((project) => (
+            <article key={project.title} className="pink-card-sparkle">
+              <div className="relative z-10 flex h-full flex-col justify-between rounded-[calc(1rem-1.5px)] bg-white p-5">
+                <div>
+                  <h2 className="mb-2 text-lg font-bold text-pink-950">{project.title}</h2>
+                  <p className="mb-4 text-sm leading-relaxed text-slate-600">
+                    {project.description}
+                  </p>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {project.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="rounded-full border border-pink-100 bg-pink-50 px-3 py-1 text-xs font-medium text-pink-700"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

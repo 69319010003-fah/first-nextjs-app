@@ -1,52 +1,58 @@
+import Link from "next/link";
+
 export default function Sidebar() {
   return (
-    <aside
-      aria-label="ข้อมูลสรุปโปรไฟล์"
-      className="w-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:sticky lg:top-24 lg:w-72 lg:shrink-0"
-    >
-      <div className="mb-4 flex flex-col items-center text-center">
-        <div className="mb-3 flex h-20 w-20 items-center justify-center rounded-full bg-brand/10 text-2xl font-bold text-brand">
-          นญ
+    <aside className="pink-glow-frame">
+      <div className="pink-glow-inner p-6">
+        <div className="flex flex-col items-center text-center">
+          <div className="relative mb-4 flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-tr from-pink-500 via-rose-400 to-fuchsia-400 p-1 shadow-md shadow-pink-200">
+            <div className="flex h-full w-full items-center justify-center rounded-full bg-white text-2xl font-bold text-pink-600">
+              นญ
+            </div>
+            <span className="sparkle-dot absolute -top-1 -right-1 text-base text-pink-500">✦</span>
+          </div>
+          <h2 className="text-lg font-bold text-slate-900">นริชญา เพชรสมบัติ</h2>
+          <p className="mt-0.5 rounded-full bg-pink-50 px-3 py-0.5 text-xs font-medium text-pink-600">
+            Front-End Developer
+          </p>
         </div>
-        <h2 className="text-lg font-bold text-slate-900">นรีชญา เพชรสมบัติ</h2>
-        <p className="text-sm text-slate-500">Front-End Developer</p>
-      </div>
 
-      <hr className="my-4 border-slate-100" />
+        <hr className="my-5 border-pink-100" />
 
-      <div className="space-y-3 text-sm text-slate-600">
-        <div>
-          <span className="block font-semibold text-slate-800">สถานศึกษา</span>
-          <span>ระดับ ปวส. สาขาเทคโนโลยีสารสนเทศ</span>
+        <div className="space-y-4 text-sm">
+          <div className="rounded-xl border border-pink-100 bg-pink-50/40 p-3">
+            <p className="font-semibold text-pink-900">สถานศึกษา</p>
+            <p className="text-slate-600">ระดับ ปวส. สาขาเทคโนโลยีสารสนเทศ</p>
+          </div>
+          <div className="rounded-xl border border-pink-100 bg-pink-50/40 p-3">
+            <p className="font-semibold text-pink-900">ความสนใจ</p>
+            <p className="text-slate-600">Web Development, UI/UX, Next.js</p>
+          </div>
+          <div className="rounded-xl border border-pink-100 bg-pink-50/40 p-3">
+            <p className="font-semibold text-pink-900">สถานะ</p>
+            <span className="mt-1 inline-flex items-center gap-1.5 rounded-full bg-pink-100 px-3 py-1 text-xs font-semibold text-pink-700">
+              <span className="h-2 w-2 animate-ping rounded-full bg-pink-500"></span>
+              พร้อมรับงาน / ฝึกงาน
+            </span>
+          </div>
         </div>
-        <div>
-          <span className="block font-semibold text-slate-800">ความสนใจ</span>
-          <span>Web Development, UI/UX, Next.js</span>
-        </div>
-        <div>
-          <span className="block font-semibold text-slate-800">สถานะ</span>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
-            พร้อมรับงาน / ฝึกงาน
-          </span>
-        </div>
-      </div>
 
-      <div className="mt-6 flex flex-col gap-2">
-        <a
-          href="https://github.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="rounded-lg bg-slate-900 px-4 py-2 text-center text-sm font-medium text-white transition hover:bg-slate-800"
-        >
-          GitHub Profile
-        </a>
-        <a
-          href="#contact"
-          className="rounded-lg border border-slate-300 px-4 py-2 text-center text-sm font-medium text-slate-700 transition hover:bg-slate-50"
-        >
-          ส่งข้อความติดต่อ
-        </a>
+        <div className="mt-6 flex flex-col gap-2.5">
+          <a
+            href="https://github.com/69319010003-fah"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full rounded-xl bg-gradient-to-r from-pink-500 to-rose-500 px-4 py-2.5 text-center text-sm font-semibold text-white shadow-md shadow-pink-200 transition hover:from-pink-600 hover:to-rose-600"
+          >
+            GitHub Profile
+          </a>
+          <Link
+            href="/contact"
+            className="w-full rounded-xl border border-pink-200 bg-pink-50/50 px-4 py-2.5 text-center text-sm font-semibold text-pink-700 transition hover:bg-pink-100/70"
+          >
+            ส่งข้อความติดต่อ
+          </Link>
+        </div>
       </div>
     </aside>
   );

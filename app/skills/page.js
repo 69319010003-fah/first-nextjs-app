@@ -1,0 +1,40 @@
+export const metadata = {
+  title: "ทักษะทางเทคนิค | Portfolio",
+};
+
+export default function SkillsPage() {
+  const skills = [
+    { name: "HTML5 & Semantic Web", level: "เชี่ยวชาญ" },
+    { name: "CSS3 / Tailwind CSS", level: "เชี่ยวชาญ" },
+    { name: "JavaScript (ES6+)", level: "ปานกลาง" },
+    { name: "React & Next.js", level: "ปานกลาง" },
+    { name: "Git & Docker", level: "พื้นฐาน" },
+    { name: "Responsive Design", level: "เชี่ยวชาญ" },
+  ];
+
+  return (
+    <section aria-labelledby="skills-heading" className="pink-glow-frame">
+      <div className="pink-glow-inner p-6 sm:p-8">
+        <div className="mb-6 flex items-center gap-2">
+          <span className="text-xl text-pink-500">✦</span>
+          <h1 id="skills-heading" className="pink-shimmer-text text-2xl font-bold sm:text-3xl">
+            ทักษะทางเทคนิค (Technical Skills)
+          </h1>
+        </div>
+
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          {skills.map((skill) => (
+            <div key={skill.name} className="pink-card-sparkle">
+              <div className="relative z-10 flex items-center justify-between rounded-[calc(1rem-1.5px)] bg-white px-4 py-3.5">
+                <span className="font-medium text-slate-800">{skill.name}</span>
+                <span className="rounded-full border border-pink-200 bg-pink-50 px-3 py-1 text-xs font-semibold text-pink-600">
+                  {skill.level}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
