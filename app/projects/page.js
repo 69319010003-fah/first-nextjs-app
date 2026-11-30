@@ -22,7 +22,7 @@ export default function ProjectsPage() {
     <section aria-labelledby="projects-heading" className="pink-glow-frame">
       <div className="pink-glow-inner p-6 sm:p-8">
         <div className="mb-6 flex items-center gap-2">
-          <span className="text-xl text-pink-500">✦</span>
+          <span className="text-xl text-pink-400 drop-shadow-[0_0_8px_#ff1e8a]">✦</span>
           <h1 id="projects-heading" className="pink-shimmer-text text-2xl font-bold sm:text-3xl">
             ผลงานเด่น (Featured Projects)
           </h1>
@@ -31,10 +31,10 @@ export default function ProjectsPage() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {projects.map((project) => (
             <article key={project.title} className="pink-card-sparkle">
-              <div className="relative z-10 flex h-full flex-col justify-between rounded-[calc(1rem-1.5px)] bg-white p-5">
+              <div className="relative z-10 flex h-full flex-col justify-between rounded-[calc(1rem-2px)] bg-[#111116] p-5">
                 <div>
-                  <h2 className="mb-2 text-lg font-bold text-pink-950">{project.title}</h2>
-                  <p className="mb-4 text-sm leading-relaxed text-slate-600">
+                  <h2 className="mb-2 text-lg font-bold text-pink-300">{project.title}</h2>
+                  <p className="mb-4 text-sm leading-relaxed text-zinc-300">
                     {project.description}
                   </p>
                 </div>
@@ -42,7 +42,7 @@ export default function ProjectsPage() {
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full border border-pink-100 bg-pink-50 px-3 py-1 text-xs font-medium text-pink-700"
+                      className="rounded-full border border-pink-500/35 bg-pink-500/15 px-3 py-1 text-xs font-medium text-pink-300"
                     >
                       {tag}
                     </span>

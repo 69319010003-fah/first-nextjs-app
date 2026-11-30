@@ -9,13 +9,13 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 border-b border-pink-200/80 bg-white/85 shadow-sm shadow-pink-100/50 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-pink-500/30 bg-black/80 shadow-lg shadow-pink-500/10 backdrop-blur-md">
       <nav
         aria-label="เมนูหลัก"
         className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6"
       >
-        <Link href="/" className="flex items-center gap-1.5 text-xl font-bold text-pink-600">
-          <span className="text-pink-400">✦</span>
+        <Link href="/" className="flex items-center gap-1.5 text-xl font-bold text-pink-500">
+          <span className="text-pink-400 drop-shadow-[0_0_8px_#ff1e8a]">✦</span>
           <span className="pink-shimmer-text">Portfolio.dev</span>
         </Link>
         <ul className="flex flex-wrap items-center gap-2 sm:gap-4 text-sm font-medium">
@@ -23,7 +23,7 @@ export default function Navbar() {
             <li key={item.href}>
               <Link
                 href={item.href}
-                className="rounded-full px-3.5 py-1.5 text-slate-700 transition hover:bg-pink-100/80 hover:text-pink-600"
+                className="rounded-full border border-transparent px-3.5 py-1.5 text-zinc-300 transition hover:border-pink-500/50 hover:bg-pink-500/15 hover:text-pink-300 hover:shadow-[0_0_15px_rgba(255,30,138,0.4)]"
               >
                 {item.label}
               </Link>

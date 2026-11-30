@@ -16,7 +16,7 @@ export default function SkillsPage() {
     <section aria-labelledby="skills-heading" className="pink-glow-frame">
       <div className="pink-glow-inner p-6 sm:p-8">
         <div className="mb-6 flex items-center gap-2">
-          <span className="text-xl text-pink-500">✦</span>
+          <span className="text-xl text-pink-400 drop-shadow-[0_0_8px_#ff1e8a]">✦</span>
           <h1 id="skills-heading" className="pink-shimmer-text text-2xl font-bold sm:text-3xl">
             ทักษะทางเทคนิค (Technical Skills)
           </h1>
@@ -25,9 +25,9 @@ export default function SkillsPage() {
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           {skills.map((skill) => (
             <div key={skill.name} className="pink-card-sparkle">
-              <div className="relative z-10 flex items-center justify-between rounded-[calc(1rem-1.5px)] bg-white px-4 py-3.5">
-                <span className="font-medium text-slate-800">{skill.name}</span>
-                <span className="rounded-full border border-pink-200 bg-pink-50 px-3 py-1 text-xs font-semibold text-pink-600">
+              <div className="relative z-10 flex items-center justify-between rounded-[calc(1rem-2px)] bg-[#111116] px-4 py-3.5">
+                <span className="font-medium text-zinc-100">{skill.name}</span>
+                <span className="rounded-full border border-pink-500/40 bg-pink-500/15 px-3 py-1 text-xs font-semibold text-pink-300 shadow-[0_0_10px_rgba(255,30,138,0.25)]">
                   {skill.level}
                 </span>
               </div>

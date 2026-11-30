@@ -4,8 +4,8 @@ export default function HomePage() {
   return (
     <section aria-labelledby="about-heading" className="pink-glow-frame">
       <div className="pink-glow-inner p-6 sm:p-8">
-        <div className="mb-3 inline-flex items-center gap-1.5 rounded-full border border-pink-200 bg-pink-50 px-3.5 py-1 text-xs font-semibold text-pink-600">
-          <span>✦</span>
+        <div className="mb-3 inline-flex items-center gap-1.5 rounded-full border border-pink-500/40 bg-pink-500/15 px-3.5 py-1 text-xs font-semibold text-pink-300 shadow-[0_0_15px_rgba(255,30,138,0.25)]">
+          <span className="text-pink-400">✦</span>
           <span>สวัสดี ยินดีต้อนรับสู่เว็บไซต์ของฉัน</span>
         </div>
 
@@ -16,8 +16,8 @@ export default function HomePage() {
           นริชญา เพชรสมบัติ — นักพัฒนาเว็บไซต์สาย Front-End
         </h1>
 
-        <div className="mb-6 rounded-2xl border border-pink-100 bg-gradient-to-br from-pink-50/60 to-white p-5">
-          <p className="leading-relaxed text-slate-700">
+        <div className="mb-6 rounded-2xl border border-pink-500/25 bg-zinc-900/75 p-5">
+          <p className="leading-relaxed text-zinc-300">
             นักศึกษาระดับ ปวส. สาขาเทคโนโลยีสารสนเทศ ที่มีความสนใจในการพัฒนาเว็บไซต์สมัยใหม่
             มุ่งเน้นการเขียนโค้ดที่เป็นระเบียบ ถูกต้องตามหลัก Semantic HTML รองรับการแสดงผลทุกขนาดหน้าจอ
             (Responsive Web Design) และใส่ใจประสบการณ์การใช้งานของผู้ใช้ (UX/UI)
@@ -27,13 +27,13 @@ export default function HomePage() {
         <div className="flex flex-wrap gap-3">
           <Link
             href="/projects"
-            className="rounded-xl bg-gradient-to-r from-pink-500 to-rose-500 px-6 py-2.5 text-sm font-semibold text-white shadow-md shadow-pink-200 transition hover:from-pink-600 hover:to-rose-600"
+            className="rounded-xl bg-gradient-to-r from-pink-600 to-rose-500 px-6 py-2.5 text-sm font-semibold text-white shadow-[0_0_20px_rgba(255,30,138,0.6)] transition hover:from-pink-500 hover:to-rose-400"
           >
             ดูผลงานทั้งหมด ✦
           </Link>
           <Link
             href="/skills"
-            className="rounded-xl border border-pink-200 bg-white px-6 py-2.5 text-sm font-semibold text-pink-700 transition hover:bg-pink-50"
+            className="rounded-xl border border-pink-500/40 bg-zinc-900/90 px-6 py-2.5 text-sm font-semibold text-pink-300 transition hover:bg-pink-500/20 hover:text-white"
           >
             ดูทักษะทางเทคนิค
           </Link>
